@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="kk"><head><meta charset="utf-8">
+<title>Жапон балалары</title>
+<meta name="claude:search" content="Interactive Kazakh reading test for grade 4 with a text about Japanese schoolchildren. The player reads the text, answers four multiple-choice questions, sees at once whether each answer is right, gets a hint after a mistake, and makes the school windows shine. Pink scene with a school and Mount Fuji. Also: quiz, тест, оқу сауаттылығы, МОДО.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--sky:light-dark(#ffc4cf,#57213f);--far:light-dark(#8a6fae,#3a2457);--wall:light-dark(#fff3ea,#d9bfc4);--soil:light-dark(#6b1f3c,#260d1b);--ink:light-dark(#3a1022,#ffe9ee);--card:light-dark(#fffafa,#40182b);--line:light-dark(#e0aebb,#8d5068);--ok:light-dark(#176b35,#8fe0a4);--okbg:light-dark(#d3f2d6,#1d5a35);--no:light-dark(#b3240f,#ffab98);--nobg:light-dark(#ffdcd2,#5b2019)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:var(--soil);color:var(--ink);font:17px/1.5 "Golos Text",Arial,sans-serif;overflow-x:clip}
+h1,h2,p{margin:0}h1{font-size:clamp(32px,6vw,50px);line-height:1.05;font-weight:800}
+button{font:inherit;cursor:pointer;min-height:48px;border-radius:12px}
+:focus-visible{outline:3px solid #e2492b;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.scene{position:relative;height:clamp(260px,38vh,350px);background:var(--sky);overflow:hidden;padding:24px max(5vw,16px)}
+.scene h1,.scene p{position:relative;z-index:3}.scene p{margin-top:8px;font-weight:600}
+.scene svg{position:absolute;display:block}
+.back{left:0;bottom:22px;width:100%;height:170px}
+.ground{position:absolute;left:0;right:0;bottom:0;height:24px;background:var(--soil)}
+.main{height:62%;width:auto;max-width:96vw;left:50%;bottom:12px;transform:translateX(-50%);z-index:2}
+.walk{animation:w .16s 6 alternate}@keyframes w{to{transform:translateY(-6px)}}
+.f rect{fill:#8d8077;transition:fill .6s}.f .sp{fill:#ffd23c;opacity:0;transition:opacity .6s}.f.on rect{fill:#7fd4f5}.f.on .sp{opacity:1}
+</style>
+<header class="scene" id="scene">
+<h1>Жапон балалары</h1><p id="score" aria-live="polite"></p>
+<svg class="back" viewBox="0 0 1200 170" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><circle cx="560" cy="60" r="52" fill="#e5324b"/><path d="M250 170Q420 130 520 34Q560 22 600 34Q700 130 870 170z" fill="var(--far)"/><path d="M520 34Q560 22 600 34L632 72L604 62L580 82L558 62L536 80L516 62L486 72z" fill="#fff"/></svg><div class="ground"></div><svg class="main" viewBox="0 0 520 200" role="img" aria-label="Жапон мектебі мен ауланы тазалап жүрген балалар"><path d="M226 56H520V194H226z" fill="var(--wall)"/><path d="M216 46H530V60H216z" fill="#8f2f4b"/><path d="M350 24H396V194H350z" fill="var(--wall)"/><path d="M343 14H403V27H343z" fill="#8f2f4b"/><circle cx="373" cy="46" r="13" fill="#fff" stroke="#8f2f4b" stroke-width="3"/><path d="M373 38V46H379" stroke="#8f2f4b" stroke-width="3" fill="none"/><path d="M356 134H390V194H356z" fill="#5c7fa8"/><path d="M373 134V194" stroke="#fff" stroke-width="3"/><path d="M262 134H338V166H262zM402 134H500V166H402z" fill="#5c7fa8" opacity=".55"/><g class="f"><rect x="262" y="74" width="38" height="32" rx="2"/><path d="M281 74V106M262 90H300" stroke="#fff" stroke-width="3"/><path class="sp" d="M292 68l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></g><g class="f"><rect x="322" y="74" width="38" height="32" rx="2"/><path d="M341 74V106M322 90H360" stroke="#fff" stroke-width="3"/><path class="sp" d="M352 68l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></g><g class="f"><rect x="402" y="74" width="38" height="32" rx="2"/><path d="M421 74V106M402 90H440" stroke="#fff" stroke-width="3"/><path class="sp" d="M432 68l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></g><g class="f"><rect x="462" y="74" width="38" height="32" rx="2"/><path d="M481 74V106M462 90H500" stroke="#fff" stroke-width="3"/><path class="sp" d="M492 68l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></g><g transform="translate(60 100)"><g id="body"><path d="M-9 62V92M9 62V92" stroke="#23304f" stroke-width="10"/><path d="M-14 94H-4M4 94H14" stroke="#2a1610" stroke-width="7" stroke-linecap="round"/><path d="M-12 30L-24 52M12 30L24 52" stroke="#3567b5" stroke-width="9" stroke-linecap="round"/><path d="M-15 24Q0 18 15 24V64H-15z" fill="#3567b5"/><path d="M4 21L15 24V64H6z" fill="#0002"/><circle r="18" fill="#f2c39c"/><path d="M-19 6Q-20-20 0-20Q20-20 19 6L12-5H-12z" fill="#2a1610"/><circle cx="-6" cy="3" r="2" fill="#111"/><circle cx="6" cy="3" r="2" fill="#111"/><path d="M-5 9Q0 13 5 9" stroke="#8a2c12" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M-19-3Q-18-25 0-25Q18-25 19-3z" fill="#ffd23c"/><path d="M-24-3H24" stroke="#e0a800" stroke-width="5" stroke-linecap="round"/><path d="M26 20L38 86" stroke="#8a5a2b" stroke-width="4"/><path d="M33 72L45 70L52 94H30z" fill="#e8b54a"/></g></g><g transform="translate(150 100)"><g ><path d="M-9 62V92M9 62V92" stroke="#f2c39c" stroke-width="6"/><path d="M-14 94H-4M4 94H14" stroke="#2a1610" stroke-width="7" stroke-linecap="round"/><path d="M-12 30L-24 52M12 30L24 52" stroke="#fff" stroke-width="9" stroke-linecap="round"/><path d="M-15 24Q0 18 15 24V64H-15z" fill="#fff"/><path d="M4 21L15 24V64H6z" fill="#0002"/><path d="M-14 50H14L22 74H-22z" fill="#c23a5e"/><circle r="18" fill="#f2c39c"/><path d="M-19 0Q-32 14-25 34Q-16 20-17 4zM19 0Q32 14 25 34Q16 20 17 4z" fill="#2a1610"/><path d="M-19 6Q-20-20 0-20Q20-20 19 6L12-5H-12z" fill="#2a1610"/><circle cx="-6" cy="3" r="2" fill="#111"/><circle cx="6" cy="3" r="2" fill="#111"/><path d="M-5 9Q0 13 5 9" stroke="#8a2c12" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M-19-3Q-18-25 0-25Q18-25 19-3z" fill="#ffd23c"/><path d="M-24-3H24" stroke="#e0a800" stroke-width="5" stroke-linecap="round"/><path d="M26 20L38 86" stroke="#8a5a2b" stroke-width="4"/><path d="M33 72L45 70L52 94H30z" fill="#e8b54a"/></g></g></svg>
+</header>
+<style>
+main{max-width:800px;margin:auto;padding:24px 16px 48px}
+.card,details{background:var(--card);border-radius:18px;padding:clamp(18px,4vw,32px)}
+.top{display:flex;justify-content:space-between;gap:12px;font-weight:600;font-size:15px}
+h2{font-size:clamp(21px,3.6vw,27px);line-height:1.25;margin:10px 0 18px}
+.text p{margin-bottom:14px;max-width:68ch}.text h2{margin-top:0}
+.a{display:flex;gap:12px;width:100%;text-align:left;align-items:center;margin-top:10px;padding:12px 16px;background:transparent;color:var(--ink);border:2px solid var(--line)}
+.a:hover:enabled{border-color:var(--ink)}.a:disabled{cursor:default}.a b{flex:none;width:1.2em}
+.a.ok{background:var(--okbg);border-color:var(--ok)}.a.no{background:var(--nobg);border-color:var(--no)}
+#msg{margin-top:18px;min-height:56px}#msg strong{display:block;font-size:22px;font-weight:800}
+.good strong{color:var(--ok)}.bad strong{color:var(--no)}
+.go{margin-top:12px;padding:10px 24px;border:0;background:#c9341a;color:#fff;font-weight:800}
+.big{font-size:60px;font-weight:800;line-height:1}
+.card ul{list-style:none;padding:0;margin:18px 0}.card li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.card li b{flex:none;max-width:40%}.card li span{flex:1}
+details{margin-top:16px;padding:0 clamp(18px,4vw,32px)}summary{cursor:pointer;font-weight:800;padding:14px 0}
+</style>
+<main>
+<section class="card" id="box"></section>
+<details id="again-text" hidden><summary>Мәтінді қайта оқу</summary><div class="text"><div class="main-text"><p>Жапонияда бала тәрбиесі мен мектеп өмірі өте ерекше ұйымдастырылған. Жапон балалары бастауыш сыныптан бастап өз-өзіне қызмет етуге, тәртіп пен тазалыққа үйренеді. Олар мектепке көбіне жаяу, өздері барады және оқу құралдарын өздері жинайды.</p><p>Жапон мектептерінде еден жуушылар жоқ. Сабақ аяқталған соң оқушылар мұғалімдерімен бірге сынып бөлмелерін, дәліздер мен ауланы өздері тазалайды. Бұл балаларды еңбексүйгіштікке, ұқыптылыққа және айналасындағы адамдардың еңбегін бағалауға тәрбиелейді. Сонымен қатар, жапон балалары түскі асты да сыныпта бірге ішіп, тамақтан соң ыдыстарын жинап, үстел үстін сүртіп қояды.</p><p>Олар кішкентай кезінен үлкендерге құрмет көрсетіп, қоғамдық орындарда тыныштық сақтауды және өзгелерге кедергі келтірмеуді басты қағида санайды. Осындай тәрбиенің арқасында жапон балалары жауапкершілігі жоғары, ұйымшыл және тәртіпті болып өседі.</p></div></div></details>
+</main>
+<script>{
+// [сұрақ, жауаптар, дұрыс жауап нөмірі (0-ден), көмек, түсіндірме]
+const Q=[
+["Жапон мектептерінде сабақ аяқталған соң оқушылар не істейді?", ["Бірден үйлеріне қайтады", "Мұғалімдерімен бірге мектепті тазалайды", "Тек үй тапсырмасын орындайды", "Аулада ойын ойнайды"], 1, "Екінші бөліктің екінші сөйлемін қайта оқы.", "Оқушылар мұғалімдерімен бірге сынып бөлмелерін, дәліздер мен ауланы тазалайды."],
+["Мәтін бойынша жапон мектептерінде кімдер жұмыс істемейді?", ["Аспаздар", "Мұғалімдер", "Еден жуушылар", "Дәрігерлер"], 2, "Екінші бөліктің ең бірінші сөйлемін қара.", "Мәтінде «Жапон мектептерінде еден жуушылар жоқ» делінген."],
+["Балалардың мектепті өздері тазалауы қандай қасиеттерді қалыптастырады?", ["Еңбексүйгіштік, ұқыптылық және өзгелердің еңбегін бағалауды", "Тек жылдамдық пен ептілікті", "Бос уақытты тиімді өткізуді", "Тек үлкендерден қорқуды"], 0, "«Тәрбиелейді» деген сөз бар сөйлемді тап.", "Тазалық балаларды еңбексүйгіштікке, ұқыптылыққа және өзгенің еңбегін бағалауға тәрбиелейді."],
+["Мәтіннің негізгі ойы қандай?", ["Жапониядағы мектеп ғимараттарының әдемілігі", "Жапон балаларының мектепке жаяу баруы", "Жапон тағамдарының пайдасы", "Жапон балаларын кішкентайынан еңбекқорлыққа, жауапкершілікке және тәртіпке баулу"], 3, "Бүкіл мәтін не туралы? Соңғы сөйлемге назар аудар.", "Мәтіннің барлық бөлігі балаларды еңбекке, жауапкершілікке және тәртіпке үйрету туралы айтады."]];
+const ITEM='Таза терезелер',END='Мектеп тап-таза болды!';
+const $=i=>document.getElementById(i),N=Q.length,fresh=()=>({i:-1,wrong:Q.map(()=>[]),done:false});
+let s=fresh();
+function draw(focus){
+  const got=Math.max(0,Math.min(N,s.i+(s.done?1:0)));
+  $('score').textContent=`${ITEM}: ${got} / ${N}`;
+  $('scene').style.setProperty('--p',got/N);
+  document.querySelectorAll('.f').forEach((f,n)=>f.classList.toggle('on',n<got));
+  $('again-text').hidden=s.i<0;
+  if(s.i<0){
+    $('again-text').open=false;
+    $('box').innerHTML=`<div class="text"><h2 tabindex="-1">Алдымен мәтінді оқы</h2>${$('again-text').querySelector('.main-text').innerHTML}</div><button class="go" id="begin">Тестті бастау</button>`;
+    $('begin').onclick=()=>{s.i=0;draw(true);scrollTo(0,0)};
+  }else if(s.i>=N){
+    const f=s.wrong.filter(w=>!w.length).length;
+    $('box').innerHTML=`<h2 tabindex="-1">${f===N?'Керемет! Бәрі бірден дұрыс!':END}</h2><p class="big">${f} / ${N}</p><p>алғашқы талпыныста дұрыс жауап</p><ul>${Q.map((q,n)=>`<li><span>${n+1}. ${q[0]}</span><b>${s.wrong[n].length?'Қайталап таптың':'Дұрыс'}</b></li>`).join('')}</ul><button class="go" id="again">Қайта бастау</button>`;
+    $('again').onclick=()=>{s=fresh();draw(true);scrollTo(0,0)};
+  }else{
+    const q=Q[s.i],w=s.wrong[s.i];
+    $('box').innerHTML=`<div class="top"><span>${s.i+1}-сұрақ, барлығы ${N}</span></div><h2 tabindex="-1">${q[0]}</h2>${q[1].map((v,n)=>`<button class="a ${s.done&&n===q[2]?'ok':w.includes(n)?'no':''}" data-n="${n}" ${s.done||w.includes(n)?'disabled':''}><b>${'ABCD'[n]}</b><span>${v}</span></button>`).join('')}<div id="msg" role="status" class="${s.done?'good':w.length?'bad':''}">${s.done?`<strong>Дұрыс!</strong>${q[4]}`:w.length?`<strong>Дұрыс емес</strong>${q[3]} Қайта таңдап көр.`:'Бір жауапты таңда.'}</div>${s.done?`<button class="go" id="next">${s.i===N-1?'Нәтижені көру':'Келесі сұрақ'}</button>`:''}`;
+    document.querySelectorAll('.a').forEach(b=>b.onclick=()=>pick(+b.dataset.n));
+    if(s.done)$('next').onclick=()=>{s.i++;s.done=false;draw(true)};
+  }
+  if(focus){const h=$('box').querySelector('h2');h.style.outline='none';h.focus({preventScroll:true})}
+}
+function pick(n){
+  if(n===Q[s.i][2]){s.done=true;const b=$('body');b.classList.remove('walk');b.getBoundingClientRect();b.classList.add('walk')}
+  else s.wrong[s.i].push(n);
+  draw();
+  if(s.done)$('next').focus({preventScroll:true});
+}
+const start=d=>{if(d&&Array.isArray(d.wrong)&&d.wrong.length===N)s=d;draw()};
+const hot=window.claude?.hot;
+hot?.snapshot?.(()=>s);
+draw();
+if(hot?.ready)hot.ready(start);else if(hot?.data)start(hot.data);
+}</script>
+</body></html>

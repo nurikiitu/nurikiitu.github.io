@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="kk"><head><meta charset="utf-8">
+<title>Ренжіткендер ме?</title>
+<meta name="claude:search" content="Interactive Kazakh reading test for grade 4 with a story about a spoiled drawing and an apology. The player reads the story, answers four multiple-choice questions, sees at once whether each answer is right, gets a hint after a mistake, and colours in a picture on an easel. Bright schoolyard look. Also: quiz, тест, оқу сауаттылығы, МОДО.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--sky:light-dark(#6fd6cb,#0f4b4e);--far:light-dark(#2f9f8f,#0b3639);--fence:light-dark(#fff6e0,#6d8a86);--soil:light-dark(#b5421d,#35130c);--ink:light-dark(#33140b,#fff0e2);--card:light-dark(#fffaf0,#4a2015);--line:light-dark(#e0b79c,#94604a);--ok:light-dark(#176b35,#8fe0a4);--okbg:light-dark(#d3f2d6,#1d5a35);--no:light-dark(#b3240f,#ffab98);--nobg:light-dark(#ffdcd2,#5b2019)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:var(--soil);color:var(--ink);font:17px/1.5 "Golos Text",Arial,sans-serif;overflow-x:clip}
+h1,h2,p{margin:0}h1{font-size:clamp(32px,6vw,50px);line-height:1.05;font-weight:800}
+button{font:inherit;cursor:pointer;min-height:48px;border-radius:12px}
+:focus-visible{outline:3px solid #e2492b;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.scene{position:relative;height:clamp(260px,38vh,350px);background:var(--sky);overflow:hidden;padding:24px max(5vw,16px)}
+.scene h1,.scene p{position:relative;z-index:3}.scene p{margin-top:8px;font-weight:600}
+.scene svg{position:absolute;display:block}
+.back{left:0;bottom:22px;width:100%;height:170px}
+.ground{position:absolute;left:0;right:0;bottom:0;height:24px;background:var(--soil)}
+.main{height:62%;width:auto;max-width:96vw;left:50%;bottom:12px;transform:translateX(-50%);z-index:2}
+.walk{animation:w .16s 6 alternate}@keyframes w{to{transform:translateY(-6px)}}
+.f{filter:grayscale(1) opacity(.28)}.f.on{filter:none}
+</style>
+<header class="scene" id="scene">
+<h1>Ренжіткендер ме?</h1><p id="score" aria-live="polite"></p>
+<svg class="back" viewBox="0 0 1200 170" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g fill="var(--far)"><circle cx="90" cy="90" r="60"/><circle cx="190" cy="110" r="50"/><circle cx="1010" cy="110" r="55"/><circle cx="1120" cy="85" r="65"/><path d="M0 110H1200V170H0z"/></g><path d="M0 128H1200M0 150H1200" stroke="var(--fence)" stroke-width="7"/><path d="M15 114V170M53 114V170M91 114V170M129 114V170M167 114V170M205 114V170M243 114V170M281 114V170M319 114V170M357 114V170M395 114V170M433 114V170M471 114V170M509 114V170M547 114V170M585 114V170M623 114V170M661 114V170M699 114V170M737 114V170M775 114V170M813 114V170M851 114V170M889 114V170M927 114V170M965 114V170M1003 114V170M1041 114V170M1079 114V170M1117 114V170M1155 114V170M1193 114V170" stroke="var(--fence)" stroke-width="12" stroke-linecap="round"/></svg><div class="ground"></div><svg class="main" viewBox="0 0 520 200" role="img" aria-label="Арман, Ерасыл және Айша сурет салып тұр"><g transform="translate(62 100)"><g ><path d="M-9 62V92M9 62V92" stroke="#27408b" stroke-width="10"/><path d="M-14 94H-4M4 94H14" stroke="#2a1610" stroke-width="7" stroke-linecap="round"/><path d="M-12 30L-24 52M12 30L24 52" stroke="#ffb020" stroke-width="9" stroke-linecap="round"/><path d="M-15 24Q0 18 15 24V64H-15z" fill="#ffb020"/><path d="M4 21L15 24V64H6z" fill="#0002"/><circle r="18" fill="#f2c39c"/><path d="M-19 6Q-20-20 0-20Q20-20 19 6L12-5H-12z" fill="#2a1610"/><circle cx="-6" cy="3" r="2" fill="#111"/><circle cx="6" cy="3" r="2" fill="#111"/><path d="M-5 9Q0 13 5 9" stroke="#8a2c12" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="-34" cy="86" r="13" fill="#fff" stroke="#222" stroke-width="2"/><path d="M-34 79l7 5-3 8h-8l-3-8z" fill="#222"/></g></g><g transform="translate(150 100)"><g ><path d="M-9 62V92M9 62V92" stroke="#3a2a55" stroke-width="10"/><path d="M-14 94H-4M4 94H14" stroke="#2a1610" stroke-width="7" stroke-linecap="round"/><path d="M-12 30L-24 52M12 30L24 52" stroke="#2f9a4a" stroke-width="9" stroke-linecap="round"/><path d="M-15 24Q0 18 15 24V64H-15z" fill="#2f9a4a"/><path d="M4 21L15 24V64H6z" fill="#0002"/><circle r="18" fill="#f2c39c"/><path d="M-19 6Q-20-20 0-20Q20-20 19 6L12-5H-12z" fill="#2a1610"/><circle cx="-6" cy="3" r="2" fill="#111"/><circle cx="6" cy="3" r="2" fill="#111"/><path d="M-5 9Q0 13 5 9" stroke="#8a2c12" stroke-width="2" fill="none" stroke-linecap="round"/></g></g><path d="M250 40L222 196M370 40L398 196M310 30V190" stroke="#7a4a1f" stroke-width="7" stroke-linecap="round"/><path d="M228 28H392V148H228z" fill="#fffdf4" stroke="#7a4a1f" stroke-width="5"/><path d="M222 150H398" stroke="#7a4a1f" stroke-width="8" stroke-linecap="round"/>
+<g class="f"><circle cx="362" cy="56" r="14" fill="#ffc21a"/><path d="M362 34V29M340 56H335M346 40L342 36M346 72L342 76" stroke="#ffc21a" stroke-width="4" stroke-linecap="round"/></g>
+<g class="f"><path d="M262 84H312V126H262z" fill="#e2492b"/><path d="M254 86L287 54L320 86z" fill="#7b2fa0"/><path d="M280 102H296V126H280z" fill="#ffe08a"/></g>
+<g class="f"><path d="M344 98H352V126H344z" fill="#7a4a1f"/><circle cx="348" cy="90" r="19" fill="#2f9a4a"/></g>
+<g class="f"><path d="M232 126H388V144H232z" fill="#57b847"/><g fill="#ff5fa2"><circle cx="244" cy="124" r="6"/><circle cx="328" cy="126" r="6"/><circle cx="378" cy="124" r="6"/></g></g><g transform="translate(452 100)"><g id="body"><path d="M-9 62V92M9 62V92" stroke="#f2c39c" stroke-width="6"/><path d="M-14 94H-4M4 94H14" stroke="#2a1610" stroke-width="7" stroke-linecap="round"/><path d="M-12 30L-24 52M12 30L24 52" stroke="#fff" stroke-width="9" stroke-linecap="round"/><path d="M-15 24Q0 18 15 24V64H-15z" fill="#fff"/><path d="M4 21L15 24V64H6z" fill="#0002"/><path d="M-14 50H14L22 74H-22z" fill="#d63a6a"/><circle r="18" fill="#f2c39c"/><path d="M-19 0Q-32 14-25 34Q-16 20-17 4zM19 0Q32 14 25 34Q16 20 17 4z" fill="#4a2412"/><path d="M-19 6Q-20-20 0-20Q20-20 19 6L12-5H-12z" fill="#4a2412"/><circle cx="-6" cy="3" r="2" fill="#111"/><circle cx="6" cy="3" r="2" fill="#111"/><path d="M-5 9Q0 13 5 9" stroke="#8a2c12" stroke-width="2" fill="none" stroke-linecap="round"/></g></g></svg>
+</header>
+<style>
+main{max-width:800px;margin:auto;padding:24px 16px 48px}
+.card,details{background:var(--card);border-radius:18px;padding:clamp(18px,4vw,32px)}
+.top{display:flex;justify-content:space-between;gap:12px;font-weight:600;font-size:15px}
+h2{font-size:clamp(21px,3.6vw,27px);line-height:1.25;margin:10px 0 18px}
+.text p{margin-bottom:14px;max-width:68ch}.text h2{margin-top:0}
+.a{display:flex;gap:12px;width:100%;text-align:left;align-items:center;margin-top:10px;padding:12px 16px;background:transparent;color:var(--ink);border:2px solid var(--line)}
+.a:hover:enabled{border-color:var(--ink)}.a:disabled{cursor:default}.a b{flex:none;width:1.2em}
+.a.ok{background:var(--okbg);border-color:var(--ok)}.a.no{background:var(--nobg);border-color:var(--no)}
+#msg{margin-top:18px;min-height:56px}#msg strong{display:block;font-size:22px;font-weight:800}
+.good strong{color:var(--ok)}.bad strong{color:var(--no)}
+.go{margin-top:12px;padding:10px 24px;border:0;background:#c9341a;color:#fff;font-weight:800}
+.big{font-size:60px;font-weight:800;line-height:1}
+.card ul{list-style:none;padding:0;margin:18px 0}.card li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.card li b{flex:none;max-width:40%}.card li span{flex:1}
+details{margin-top:16px;padding:0 clamp(18px,4vw,32px)}summary{cursor:pointer;font-weight:800;padding:14px 0}
+</style>
+<main>
+<section class="card" id="box"></section>
+<details id="again-text" hidden><summary>Мәтінді қайта оқу</summary><div class="text"><div class="main-text"><p>Түскі үзілісте 4-сынып оқушылары мектеп ауласында доп ойнап жүрді. Бір кезде Арманның қатты тепкен добы аула шетінде сурет салып отырған Айшаның бояу суын төгіп кетті. Айшаның жаңа ғана аяқтаған әдемі суретіне бояу жайылып, бүлініп қалды. Қыз бала көңілі босап, жылап жіберді.</p><p>Арман добын ала салып, ойынды жалғастырмақ болды. Бірақ оның досы Ерасыл допты тоқтатып, Арманға қарады:<br>– Біз оны әдейі ренжіткен жоқпыз ғой, өзі шетте отырды емес пе? – деді Арман ақталып.<br>– Әдейі істемесек те, біздің кесірімізден оның еңбегі зая кетті. Кешірім сұрап, көмектесуіміз керек, – деді Ерасыл.</p><p>Екі дос Айшаның қасына келіп, шын жүректен кешірім сұрады. Содан соң Ерасыл сөмкесінен таза сурет дәптері мен түрлі-түсті қарындаштарын алып, Айшаға ұсынды. Арман да өз қателігін түсініп, Айшаға сурет салуға қайта көмектесті. Үшеуі бірге бұрынғыдан да әдемі сурет салып шықты. Айшаның реніші лезде басылып, жүзіне күлкі үйірілді.</p></div></div></details>
+</main>
+<script>{
+// [сұрақ, жауаптар, дұрыс жауап нөмірі (0-ден), көмек, түсіндірме]
+const Q=[
+["Мәтін бойынша Ерасылдың бойынан қандай қасиет байқалады?", ["Мақтаншақтық пен өзімшілдік", "Әділдік пен жанашырлық", "Қорқақтық пен жалқаулық", "Сабырсыздық пен ашушаңдық"], 1, "Ерасыл допты тоқтатып, Арманға не деді? Айшаға не берді?", "Ерасыл кінәні мойындап, Айшаға көмектесті. Бұл оның әділ әрі жанашыр екенін көрсетеді."],
+["Мәтіннің негізгі ойы қандай?", ["Мектеп ауласында доп ойнауға болмайды.", "Суретті тек сынып ішінде салу керек.", "Байқамай біреуді ренжітіп алсаң, кешірім сұрап, қатеңді түзеу керек.", "Достар ешқашан бір-бірімен ойнамауы тиіс."], 2, "Екі дос оқиғаның соңында не істеді?", "Балалар әдейі істемесе де, кешірім сұрап, қателігін түзеді."],
+["Егер Ерасыл допты тоқтатпай, Арманның сөзімен келіскенде, оқиға қалай аяқталуы мүмкін еді? Мәтін мазмұнына сүйене отырып, ең ықтимал нұсқаны табыңыз.", ["Айша суретінің бүлінгеніне қуанып, ойынға қосылып кетер еді.", "Айшаның көңілі құлазып, достарына деген реніші ұзақ уақыт сақталып қалар еді.", "Арман мен Ерасыл мектеп ауласында сурет салу жарысын ұйымдастырар еді.", "Айша бояу суын өзі төгіп алғанын мойындап, кешірім сұрар еді."], 1, "Ешкім кешірім сұрамаса, Айша өзін қалай сезінер еді?", "Кешірім мен көмек болмаса, Айшаның реніші басылмас еді."],
+["Мәтіндегі «еңбегі зая кетті» деген тіркестің мағынасын ашатын сөйлемді анықтаңыз.", ["Уақытын бөліп, ынтамен жасаған жұмысы нәтижесіз қалды.", "Дәптері мен қарындаштарын сыныпта ұмытып кетті.", "Салған суреті мектеп көрмесінде бірінші орын алды.", "Достарымен бірге ойнауға уақыты жетпей қалды."], 0, "Айшаның жаңа аяқтаған суретіне не болды?", "«Зая кету» – босқа кету. Айшаның ынтамен салған суреті бүлініп қалды."]];
+const ITEM='Суреттің боялған бөлігі',END='Сурет бұрынғыдан да әдемі шықты!';
+const $=i=>document.getElementById(i),N=Q.length,fresh=()=>({i:-1,wrong:Q.map(()=>[]),done:false});
+let s=fresh();
+function draw(focus){
+  const got=Math.max(0,Math.min(N,s.i+(s.done?1:0)));
+  $('score').textContent=`${ITEM}: ${got} / ${N}`;
+  $('scene').style.setProperty('--p',got/N);
+  document.querySelectorAll('.f').forEach((f,n)=>f.classList.toggle('on',n<got));
+  $('again-text').hidden=s.i<0;
+  if(s.i<0){
+    $('again-text').open=false;
+    $('box').innerHTML=`<div class="text"><h2 tabindex="-1">Алдымен мәтінді оқы</h2>${$('again-text').querySelector('.main-text').innerHTML}</div><button class="go" id="begin">Тестті бастау</button>`;
+    $('begin').onclick=()=>{s.i=0;draw(true);scrollTo(0,0)};
+  }else if(s.i>=N){
+    const f=s.wrong.filter(w=>!w.length).length;
+    $('box').innerHTML=`<h2 tabindex="-1">${f===N?'Керемет! Бәрі бірден дұрыс!':END}</h2><p class="big">${f} / ${N}</p><p>алғашқы талпыныста дұрыс жауап</p><ul>${Q.map((q,n)=>`<li><span>${n+1}. ${q[0]}</span><b>${s.wrong[n].length?'Қайталап таптың':'Дұрыс'}</b></li>`).join('')}</ul><button class="go" id="again">Қайта бастау</button>`;
+    $('again').onclick=()=>{s=fresh();draw(true);scrollTo(0,0)};
+  }else{
+    const q=Q[s.i],w=s.wrong[s.i];
+    $('box').innerHTML=`<div class="top"><span>${s.i+1}-сұрақ, барлығы ${N}</span></div><h2 tabindex="-1">${q[0]}</h2>${q[1].map((v,n)=>`<button class="a ${s.done&&n===q[2]?'ok':w.includes(n)?'no':''}" data-n="${n}" ${s.done||w.includes(n)?'disabled':''}><b>${'ABCD'[n]}</b><span>${v}</span></button>`).join('')}<div id="msg" role="status" class="${s.done?'good':w.length?'bad':''}">${s.done?`<strong>Дұрыс!</strong>${q[4]}`:w.length?`<strong>Дұрыс емес</strong>${q[3]} Қайта таңдап көр.`:'Бір жауапты таңда.'}</div>${s.done?`<button class="go" id="next">${s.i===N-1?'Нәтижені көру':'Келесі сұрақ'}</button>`:''}`;
+    document.querySelectorAll('.a').forEach(b=>b.onclick=()=>pick(+b.dataset.n));
+    if(s.done)$('next').onclick=()=>{s.i++;s.done=false;draw(true)};
+  }
+  if(focus){const h=$('box').querySelector('h2');h.style.outline='none';h.focus({preventScroll:true})}
+}
+function pick(n){
+  if(n===Q[s.i][2]){s.done=true;const b=$('body');b.classList.remove('walk');b.getBoundingClientRect();b.classList.add('walk')}
+  else s.wrong[s.i].push(n);
+  draw();
+  if(s.done)$('next').focus({preventScroll:true});
+}
+const start=d=>{if(d&&Array.isArray(d.wrong)&&d.wrong.length===N)s=d;draw()};
+const hot=window.claude?.hot;
+hot?.snapshot?.(()=>s);
+draw();
+if(hot?.ready)hot.ready(start);else if(hot?.data)start(hot.data);
+}</script>
+</body></html>
