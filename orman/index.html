@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="kk"><head><meta charset="utf-8">
+<title>Құпия орман</title>
+<meta name="claude:search" content="Interactive Kazakh reading-literacy quiz for grade 4 about the tale of the Rooster and the Peacock. The player answers four multiple-choice questions, sees at once whether each answer is right, gets a hint after a mistake, and collects golden peacock feathers. Green forest look. Also: test, quiz game, тест, оқу сауаттылығы.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--sky:light-dark(#b5e3a6,#0d3f42);--sun:light-dark(#fff3b8,#e9e3b4);--far:light-dark(#7cc48a,#125450);--near:light-dark(#2f8a5b,#0c3d35);--soil:light-dark(#0f4a38,#061f1b);--ink:light-dark(#0d2f26,#e8f5e4);--card:light-dark(#fbfff5,#10352d);--line:light-dark(#a9cbb0,#467565);--empty:light-dark(#5fa777,#23625a);--ok:light-dark(#176b35,#8fe0a4);--okbg:light-dark(#d3f2d6,#1d5a35);--no:light-dark(#b3240f,#ffab98);--nobg:light-dark(#ffdcd2,#5b2019)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:var(--soil);color:var(--ink);font:17px/1.5 "Golos Text",Arial,sans-serif;overflow-x:clip}
+h1,h2,p{margin:0}h1{font-size:clamp(32px,6vw,50px);line-height:1.05;font-weight:800}
+button{font:inherit;cursor:pointer;min-height:48px;border-radius:12px}
+:focus-visible{outline:3px solid #e2492b;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.scene{position:relative;height:clamp(250px,38vh,350px);background:var(--sky);overflow:hidden;padding:24px max(5vw,16px)}
+.scene h1,.scene p{position:relative;z-index:2}.scene p{margin-top:8px;font-weight:600}
+.scene svg{position:absolute;display:block}
+#sun{width:120px;left:46%;top:34px}#wood{left:0;bottom:22px;width:100%;height:190px}
+.ground{position:absolute;left:0;right:0;bottom:0;height:24px;background:var(--soil)}
+#cock{width:clamp(105px,18vw,150px);bottom:16px;left:max(4vw,10px)}
+#pea{width:clamp(170px,30vw,250px);bottom:16px;right:max(3vw,6px)}
+.f path:first-child{fill:var(--empty);transition:fill .6s}.f .e1,.f .e2{fill:#0003;transition:fill .6s}
+.f.on path:first-child{fill:#ffc629}.f.on .e1{fill:#0b8f86}.f.on .e2{fill:#123a8c}
+.walk{animation:w .16s 6 alternate}@keyframes w{to{transform:translateY(-7px)}}
+</style>
+<header class="scene">
+<h1>Құпия орман</h1><p id="score" aria-live="polite">Қауырсындар: 0 / 4</p>
+<svg id="sun" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="var(--sun)"/></svg>
+<svg id="wood" viewBox="0 0 1200 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g fill="var(--far)"><path d="M20 60L66 200H-26z"/><path d="M95 75L141 200H49z"/><path d="M170 30L216 200H124z"/><path d="M245 45L291 200H199z"/><path d="M320 60L366 200H274z"/><path d="M395 75L441 200H349z"/><path d="M470 30L516 200H424z"/><path d="M545 45L591 200H499z"/><path d="M620 60L666 200H574z"/><path d="M695 75L741 200H649z"/><path d="M770 30L816 200H724z"/><path d="M845 45L891 200H799z"/><path d="M920 60L966 200H874z"/><path d="M995 75L1041 200H949z"/><path d="M1070 30L1116 200H1024z"/><path d="M1145 45L1191 200H1099z"/></g><g fill="var(--near)"><path d="M-10 100L30 200H-50z"/><path d="M85 105L125 200H45z"/><path d="M180 110L220 200H140z"/><path d="M275 115L315 200H235z"/><path d="M370 120L410 200H330z"/><path d="M465 125L505 200H425z"/><path d="M560 130L600 200H520z"/><path d="M655 135L695 200H615z"/><path d="M750 140L790 200H710z"/><path d="M845 95L885 200H805z"/><path d="M940 100L980 200H900z"/><path d="M1035 105L1075 200H995z"/><path d="M1130 110L1170 200H1090z"/></g></svg>
+<div class="ground"></div>
+<svg id="cock" viewBox="0 0 150 150" role="img" aria-label="Әтеш"><g id="body"><path d="M50 98Q4 100 8 40Q24 62 40 66Q22 40 34 22Q46 58 66 78z" fill="#17594f"/><path d="M44 88Q22 70 22 46Q38 74 62 82z" fill="#e8a01c"/><path d="M68 122V146M68 146h12M84 122V146M84 146h12" stroke="#e8901c" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M40 88Q60 74 84 72Q88 40 104 34Q122 34 122 54Q116 128 76 128Q46 126 40 88z" fill="#c4481d"/><path d="M84 72Q88 40 104 34Q122 34 122 54Q121 78 113 94Q98 96 84 72z" fill="#f0a72b"/><path d="M52 92Q74 82 94 98Q78 118 56 108z" fill="#8a2c12"/><path d="M94 38Q90 22 100 26Q102 12 110 22Q120 14 119 28Q126 28 121 40Q108 30 94 38z" fill="#dd2a1f"/><path d="M121 48L138 54L121 60z" fill="#ffd257" stroke="#a5600a"/><path d="M116 62Q126 66 120 78Q111 74 116 62z" fill="#dd2a1f"/><circle cx="111" cy="48" r="4.500" fill="#fff"/><circle cx="112.500" cy="48" r="2.300" fill="#111"/></g></svg>
+<svg id="pea" viewBox="0 0 260 222" role="img" aria-label="Тотықұс"><g class="f" transform="rotate(-54 130 178)"><path d="M130 176Q96 90 130 14Q164 90 130 176z"/><path d="M130 176V60" stroke="#0004" stroke-width="3"/><ellipse class="e1" cx="130" cy="58" rx="13" ry="19"/><ellipse class="e2" cx="130" cy="61" rx="7" ry="11"/></g><g class="f" transform="rotate(-18 130 178)"><path d="M130 176Q96 90 130 14Q164 90 130 176z"/><path d="M130 176V60" stroke="#0004" stroke-width="3"/><ellipse class="e1" cx="130" cy="58" rx="13" ry="19"/><ellipse class="e2" cx="130" cy="61" rx="7" ry="11"/></g><g class="f" transform="rotate(18 130 178)"><path d="M130 176Q96 90 130 14Q164 90 130 176z"/><path d="M130 176V60" stroke="#0004" stroke-width="3"/><ellipse class="e1" cx="130" cy="58" rx="13" ry="19"/><ellipse class="e2" cx="130" cy="61" rx="7" ry="11"/></g><g class="f" transform="rotate(54 130 178)"><path d="M130 176Q96 90 130 14Q164 90 130 176z"/><path d="M130 176V60" stroke="#0004" stroke-width="3"/><ellipse class="e1" cx="130" cy="58" rx="13" ry="19"/><ellipse class="e2" cx="130" cy="61" rx="7" ry="11"/></g><path d="M122 200V220M122 220h-12M142 200V220M142 220h-12" stroke="#d8901c" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M104 104Q88 86 100 74Q118 66 122 86Q124 112 152 138Q176 172 146 200Q104 212 100 168Q100 136 104 104z" fill="#1557b0"/><path d="M122 86Q124 112 152 138Q176 172 146 200Q134 204 124 203Q152 170 128 138Q112 112 122 86z" fill="#0b3a80"/><path d="M108 72L100 50M111 71V46M114 72L122 50" stroke="#0b3a80" stroke-width="2.500"/><g fill="#19b5a5"><circle cx="100" cy="49" r="4"/><circle cx="111" cy="45" r="4"/><circle cx="122" cy="49" r="4"/></g><path d="M98 84L82 92L99 95z" fill="#ffd257" stroke="#a5600a"/><circle cx="106" cy="85" r="5" fill="#fff"/><circle cx="104.500" cy="85" r="2.500" fill="#111"/></svg>
+</header>
+<style>
+main{max-width:800px;margin:auto;padding:24px 16px 48px}
+.card{background:var(--card);border-radius:18px;padding:clamp(18px,4vw,32px)}
+.top{display:flex;justify-content:space-between;gap:12px;font-weight:600;font-size:15px}
+h2{font-size:clamp(21px,3.6vw,27px);line-height:1.25;margin:10px 0 18px}
+.a{display:flex;gap:12px;width:100%;text-align:left;align-items:center;margin-top:10px;padding:12px 16px;background:transparent;color:var(--ink);border:2px solid var(--line)}
+.a:hover:enabled{border-color:var(--ink)}.a:disabled{cursor:default}.a b{flex:none;width:1.2em}
+.a.ok{background:var(--okbg);border-color:var(--ok)}.a.no{background:var(--nobg);border-color:var(--no)}
+#msg{margin-top:18px;min-height:56px}#msg strong{display:block;font-size:22px;font-weight:800}
+.good strong{color:var(--ok)}.bad strong{color:var(--no)}
+.go{margin-top:12px;padding:10px 24px;border:0;background:#c9341a;color:#fff;font-weight:800}
+.big{font-size:60px;font-weight:800;line-height:1}
+.card ul{list-style:none;padding:0;margin:18px 0}.card li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+</style>
+<main>
+<section class="card" id="box"></section>
+</main>
+<script>{
+// [тақырып, сұрақ, жауаптар, дұрыс жауап нөмірі (0-ден), көмек, түсіндірме]
+const Q=[["Кейіпкерді сипаттау", "Әтешті сипаттайтын сөздер қатарын анықтаңыз.", ["Салақ, көріксіз, қатал.", "Әдемі, көркем, мейірімді.", "Ажарлы, көрікті, талапшыл.", "Әдемі, сымбатты, тәкаппар.", "Сұлу, жанашыр, адал."], 3, "Екі сөз сырт келбетін, бір сөз мінезін сипаттауы керек. Әтеш өзін қалай ұстады?", "«Әдемі», «сымбатты» сөздері сырт келбетін, ал «тәкаппар» сөзі мінезін сипаттайды."],
+["Кейіпкердің мінез-құлқы", "Әтештің Тотықұсқа киімін киюге беруіне себеп болған мінез-құлқын анықтаңыз.", ["Әтештің сенгіштігі.", "Әтештің адалдығы.", "Әтештің жанашырлығы.", "Әтештің кербездігі.", "Әтештің тәкаппарлығы."], 0, "Әтеш Тотықұстың берген сөзін қалай қабылдады?", "Әтеш Тотықұстың киімді қайтаратынына сенді. Бұл оның сенгіштігін көрсетеді."],
+["Негізгі ойды анықтау", "Мәтіндегі негізгі ойға сәйкес келетін мақалды анықтаңыз.", ["Шындық қамал бұзар.", "Досы көпті жау алмайды.", "Өтірікші кісі уәдешіл келеді.", "Кең болсаң, кем болмайсың.", "Жақсы ай мен күндей."], 2, "Тотықұс не істеуге уәде берді? Сол уәде орындалды ма?", "Мақалда уәде беріп, оны орындамайтын адамның мінезі айтылған."],
+["Кейіпкердің әрекетін бағалау", "Тотықұстың іс-әрекетін бағалаңыз.", ["Тотықұс – жанашыр жан.", "Тотықұс – уәдеде тұрмайтын кейіпкер.", "Тотықұс – еңбексүйгіш құс.", "Тотықұс – кербез кейіпкер.", "Тотықұс – адал дос."], 1, "Тотықұстың берген уәдесін істеген ісімен салыстыр.", "Кейіпкерді бағалау үшін оның берген уәдесін ісімен салыстыр. Тотықұс киімді қайтаруға берген уәдесін орындамады."]];
+const $=i=>document.getElementById(i),N=Q.length;
+let s={i:0,wrong:Q.map(()=>[]),done:false};
+const first=()=>s.wrong.filter(w=>!w.length).length;
+function draw(focus){
+  const grains=Math.min(N,s.i+(s.done?1:0));
+  $('score').textContent=`Қауырсындар: ${grains} / ${N}`;
+  document.querySelectorAll('.f').forEach((f,n)=>f.classList.toggle('on',n<grains));
+  if(s.i>=N){
+    const f=first();
+    $('box').innerHTML=`<h2 tabindex="-1">${f===N?'Керемет! Бәрі бірден дұрыс!':'Барлық қауырсынды жинадың!'}</h2><p class="big">${f} / ${N}</p><p>алғашқы талпыныста дұрыс жауап</p><ul>${Q.map((q,n)=>`<li><span>${n+1}. ${q[0]}</span><b>${s.wrong[n].length?'Қайталап таптың':'Дұрыс'}</b></li>`).join('')}</ul><button class="go" id="again">Қайта бастау</button>`;
+    $('again').onclick=()=>{s={i:0,wrong:Q.map(()=>[]),done:false};draw(true)};
+  }else{
+    const q=Q[s.i],w=s.wrong[s.i];
+    $('box').innerHTML=`<div class="top"><span>${q[0]}</span><span>${s.i+1}-сұрақ, барлығы ${N}</span></div><h2 tabindex="-1">${q[1]}</h2>${q[2].map((v,n)=>`<button class="a ${s.done&&n===q[3]?'ok':w.includes(n)?'no':''}" data-n="${n}" ${s.done||w.includes(n)?'disabled':''}><b>${'АӘБВГ'[n]}</b><span>${v}</span></button>`).join('')}<div id="msg" role="status" class="${s.done?'good':w.length?'bad':''}">${s.done?`<strong>Дұрыс!</strong>${q[5]}`:w.length?`<strong>Дұрыс емес</strong>${q[4]} Қайта таңдап көр.`:'Бір жауапты таңда.'}</div>${s.done?`<button class="go" id="next">${s.i===N-1?'Нәтижені көру':'Келесі сұрақ'}</button>`:''}`;
+    document.querySelectorAll('.a').forEach(b=>b.onclick=()=>pick(+b.dataset.n));
+    if(s.done){$('next').onclick=()=>{s.i++;s.done=false;draw(true)}}
+  }
+  if(focus){const h=$('box').querySelector('h2');h.style.outline='none';h.focus({preventScroll:true})}
+}
+function pick(n){
+  if(n===Q[s.i][3]){s.done=true;const b=$('body');b.classList.remove('walk');b.getBoundingClientRect();b.classList.add('walk')}
+  else s.wrong[s.i].push(n);
+  draw();
+  if(s.done)$('next').focus({preventScroll:true});
+}
+const start=d=>{if(d&&Array.isArray(d.wrong)&&d.wrong.length===N)s=d;draw()};
+const hot=window.claude?.hot;
+hot?.snapshot?.(()=>s);
+draw();
+if(hot?.ready)hot.ready(start);else if(hot?.data)start(hot.data);
+}</script>
+</body></html>
